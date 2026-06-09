@@ -1,0 +1,7 @@
+.cache/
+.java/
+.npm/
+.nvm/
+node_modules/
+*.log
+.DS_Store
